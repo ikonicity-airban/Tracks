@@ -1,0 +1,11 @@
+{
+  "name": "Day Manager",
+  "description": "A mobile application to help you manage your day with notes, tasks, location reminders, and Google Workspace integrations.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
